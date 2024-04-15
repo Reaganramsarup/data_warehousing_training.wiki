@@ -9,3 +9,6 @@ Welcome to the data warehouse training repo. This repo contains the content that
 * Dashboarding
 
 It is a mix of content gathered from around the web (Udemy courses, Snowflake data / projects) as well as custom created content. 
+
+The course is broken down into several areas. The Agenda for which is below:
+
